@@ -48,7 +48,6 @@
     "tailwind-merge": "^3.4.0"
   },
   "devDependencies": {
-    "@next/swc-win32-x64-msvc": "^16.2.10",
     "@tailwindcss/typography": "^0.5.19",
     "@types/bcryptjs": "^3.0.0",
     "@types/node": "^22.0.0",
